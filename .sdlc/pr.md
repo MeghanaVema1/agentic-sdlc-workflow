@@ -2,9 +2,15 @@
 
 ## Status
 
-`READY_FOR_PR`
+`COMPLETE`
 
 Verification succeeded and PR-01 is approved. A public GitHub repository was created at `https://github.com/MeghanaVema1/agentic-sdlc-workflow`. The repository and feature branch are authenticated and pushed.
+
+## Pull Request
+
+- PR: https://github.com/MeghanaVema1/agentic-sdlc-workflow/pull/1
+- Base: `main`
+- Head: `agentic-sdlc-workflow`
 
 ## Required PR sections
 

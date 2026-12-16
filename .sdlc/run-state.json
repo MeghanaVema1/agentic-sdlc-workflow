@@ -43,7 +43,7 @@
       "evidence": ".sdlc/verification.md"
     },
     "pull_request": {
-      "status": "BLOCKED",
+      "status": "COMPLETE",
       "evidence": ".sdlc/pr.md"
     }
   },
