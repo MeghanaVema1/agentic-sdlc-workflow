@@ -24,14 +24,14 @@ Verification passed the available repository consistency checks after REQ-01, AR
 - `.github/agents/`: implementation evidence exists.
 - `.sdlc/code-review.md`: status is `COMPLETE`.
 - `.sdlc/verification.md`: active verification evidence.
-- `.sdlc/pr.md`: `NOT_STARTED`; no PR action occurred.
+- `.sdlc/pr.md`: `COMPLETE`; PR #1 is open at `https://github.com/MeghanaVema1/agentic-sdlc-workflow/pull/1`.
 - `.sdlc/approvals.md`: independent approval anchors exist.
 
 ## Final disposition
 
 `COMPLETE`
 
-The JSON parse, required-artifact inventory, approval-anchor verification, and stale active-blocker scan pass. PR creation remains prohibited until a separate PR approval exists.
+The JSON parse, required-artifact inventory, approval-anchor verification, and stale active-blocker scan pass. PR #1 was created after the separate PR approval.
 
 ## Evidence format
 
