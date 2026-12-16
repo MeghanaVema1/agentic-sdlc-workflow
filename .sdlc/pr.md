@@ -4,7 +4,7 @@
 
 `BLOCKED`
 
-Verification succeeded and PR-01 is approved, but GitHub CLI authentication was not completed. The browser remained signed into `MeghanaVema1`, while GitHub CLI reported no authenticated host. No PR or remote repository was created.
+Verification succeeded and PR-01 is approved. A public GitHub repository was created at `https://github.com/MeghanaVema1/agentic-sdlc-workflow`. The local changes were not pushed because GitHub CLI authorization did not complete and Git rejected unauthenticated HTTPS push. No PR was created.
 
 ## Required PR sections
 
