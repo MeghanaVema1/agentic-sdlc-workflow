@@ -47,5 +47,5 @@
       "evidence": ".sdlc/pr.md"
     }
   },
-  "note": "REQ-01, ARCH-01, and PLAN-01 are ordered and approved. Code review and verification are complete. PR progression requires separate explicit human approval."
+  "note": "REQ-01, ARCH-01, and PLAN-01 are ordered and approved. Code review and verification are complete. GitHub repository creation and PR progression are blocked on GitHub CLI authentication."
 }

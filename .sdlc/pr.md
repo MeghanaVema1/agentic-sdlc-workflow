@@ -4,7 +4,7 @@
 
 `BLOCKED`
 
-Verification succeeded and PR-01 is approved, but the workspace is not a Git repository and no GitHub remote/PR tooling is available. No PR was created.
+Verification succeeded and PR-01 is approved, but GitHub CLI authentication was not completed. The browser remained signed into `MeghanaVema1`, while GitHub CLI reported no authenticated host. No PR or remote repository was created.
 
 ## Required PR sections
 
