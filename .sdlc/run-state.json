@@ -1,0 +1,51 @@
+{
+  "run_status": "BLOCKED",
+  "current_stage": "pull_request",
+  "stages": {
+    "requirements": {
+      "status": "COMPLETE",
+      "artifact": "requirements.md",
+      "approval_record": ".sdlc/approvals.md#requirements-baseline-approval--req-01",
+      "approval_status": "APPROVED",
+      "approved_at": "2026-12-16T11:34:00.000+05:30"
+    },
+    "architecture": {
+      "status": "COMPLETE",
+      "artifact": "architecture.md",
+      "approval_record": ".sdlc/approvals.md#architecture-approval--arch-01",
+      "approval_status": "APPROVED",
+      "approved_at": "2026-12-16T11:50:44.842+05:30"
+    },
+    "design_review": {
+      "status": "COMPLETE",
+      "artifact": "design-review.md",
+      "evidence": "Architecture was reviewed against requirements; no architecture revision was made without a human-approved decision."
+    },
+    "implementation_planning": {
+      "status": "COMPLETE",
+      "artifact": "impl-plan.md",
+      "approval_record": ".sdlc/approvals.md#implementation-plan-dependency-order-approval--plan-01",
+      "approval_status": "APPROVED",
+      "approved_at": "2026-12-16T11:50:44.842+05:30"
+    },
+    "implementation": {
+      "status": "COMPLETE",
+      "artifact": ".github/agents/",
+      "evidence": "Workflow instructions and repository evidence contracts are implemented."
+    },
+    "code_review": {
+      "status": "COMPLETE",
+      "evidence": ".sdlc/code-review.md",
+      "blocking_findings": []
+    },
+    "verification": {
+      "status": "COMPLETE",
+      "evidence": ".sdlc/verification.md"
+    },
+    "pull_request": {
+      "status": "BLOCKED",
+      "evidence": ".sdlc/pr.md"
+    }
+  },
+  "note": "REQ-01, ARCH-01, and PLAN-01 are ordered and approved. Code review and verification are complete. PR progression requires separate explicit human approval."
+}
