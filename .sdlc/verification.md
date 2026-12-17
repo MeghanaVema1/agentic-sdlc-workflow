@@ -27,7 +27,7 @@ Verification passed the available repository consistency checks after REQ-01, AR
 
 ### CI check
 
-`.github/workflows/verify-sdlc.yml` runs `scripts/verify-sdlc.ps1` on pushes to the workflow branches and pull requests targeting `main`. **CI status: PENDING** until GitHub Actions finishes the run for this evidence update; the result will appear in the PR Checks tab.
+`.github/workflows/verify-sdlc.yml` runs `scripts/verify-sdlc.ps1` on pushes to the workflow branches and pull requests targeting `main`. GitHub Actions run [49985581633](https://github.com/MeghanaVema1/agentic-sdlc-workflow/actions/runs/49985581633) **passed**: setup, checkout, and the verification job succeeded. Its log contains the same five `[PASS]` lines shown above. The initial run emitted a non-blocking Node.js 20 deprecation warning from `actions/checkout@v4`; the workflow now uses `actions/checkout@v5` to address it, and the updated run will appear in the PR Checks tab.
 
 ## Required artifact and approval verification
 
